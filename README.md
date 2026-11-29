@@ -84,7 +84,7 @@ The runtime that enforces those standards for regulated industries, with a signe
 
 ### 24/7 Agents and the African Web
 
-**Africa's web is open to AI agents; the gap is in the chat and the wallet.** A preregistered study of the top 5,000 websites in 21 countries: five African markets (Nigeria, Kenya, South Africa, Ghana and Egypt), India, Brazil and the United States, and 13 further African countries. Each site was placed on a ladder of agent readiness, labelled for the Critical User Journeys agents are built for, and matched to the payment rails behind its checkout.
+**In five African markets, one commercial website in 14 ends the sale in a chat app. In the United States, 2 of 1,885 do.** Fewer African sites refuse AI agents than American ones; for agents that shop for people, the sale, with its chat and payment, is where they would stop. A preregistered study of the top 5,000 websites in 21 countries: five African markets (Nigeria, Kenya, South Africa, Ghana and Egypt), India, Brazil and the United States, and 13 further African countries. Each site was placed on a ladder of agent readiness, labelled for the Critical User Journeys agents are built for, and matched to the payment rails behind its checkout.
 
 | Finding | Five African markets | United States |
 |---|---|---|
@@ -98,7 +98,7 @@ The runtime that enforces those standards for regulated industries, with a signe
 
 ### The Reading Bill
 
-**What it costs an AI agent to read the African web, and who shapes the price.** On the median page an agent reads in Africa, as served HTML, 98% of the tokens it pays for are markup, not visible text. The study measured 100,351 pages on 48,735 local websites in 18 African countries, opened 4,431 pages in a real browser from Johannesburg, built the same page four ways in WordPress, and collected 11,143 answers from five AI models.
+**On the median African web page, 98% of the HTML an AI agent reads is markup, not text.** To find a price or a phone number, Claude Fable 5.2 used 15 times the tokens reading raw HTML as reading the accessibility tree, with no measurable difference in accuracy. The study measured 100,351 pages on 48,735 local websites in 18 African countries, opened 4,431 pages in a real browser from Johannesburg, built the same page four ways in WordPress, and collected 11,143 answers from five AI models.
 
 | Finding | Result |
 |---|---|
@@ -111,7 +111,7 @@ The runtime that enforces those standards for regulated industries, with a signe
 
 ### The ACE tokenizer audit
 
-The **[ACE tokenizer audit](https://tbrunoh.github.io/tokenizer-audit/)** measures what 59 African language varieties cost against English on nine released tokenizers: eight cost at most 1.5 times English on a released tokenizer today, and Somali and Oromo miss that mark on all nine. Cite it as [doi:10.5281/zenodo.24565738](https://doi.org/10.5281/zenodo.24565738).
+**Eight of 59 African language varieties cost at most 1.5 times English on their best released tokenizer.** The **[ACE tokenizer audit](https://tbrunoh.github.io/tokenizer-audit/)** measures nine released tokenizers on FLORES-200 and on ACE's own text: for Amharic, Gemma 4 needs a third of o200k's tokens, Somali and Oromo miss 1.5 on all nine, and on a basic phone ACE's French facts take more than twice the SMS of English. Cite it as [doi:10.5281/zenodo.24565738](https://doi.org/10.5281/zenodo.24565738).
 
 <br><br>
 
