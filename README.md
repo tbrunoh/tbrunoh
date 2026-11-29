@@ -25,7 +25,7 @@
 
 By day I am a Product and Ecosystem Leader in AI Ecosystems at Google, where I shape strategy for how AI agents reach the web: what they can access, how they identify themselves, and what publishers and creators get in return. Outside of it, my personal projects are **[ACE](#ace-the-african-context-engine)**, checked, local, citable knowledge for Africa on any phone (USSD, SMS/RCS, voice, WhatsApp and MCP); **[Korext](https://korext.com)**, a governance runtime for AI generated code with **[seven open standards](https://oss.korext.com)** that make AI written software traceable, licensable and accountable; and **[Inclusive Skin AI](#inclusive-skin-ai)**, skin analysis built for melanin-rich skin first.
 
-I write about AI that reaches people on the phones they already own, about what AI agents pay to read the web, and about getting public data to the people it is meant to serve: **[Writing](https://tbrunoh.github.io/writing/)**. My latest research is **[The Reading Bill](#research-the-reading-bill)**.
+I write about AI that reaches people on the phones they already own, about what AI agents pay to read the web, and about getting public data to the people it is meant to serve: **[Writing](https://tbrunoh.github.io/writing/)**. My latest research is **[The Reading Bill](#the-reading-bill)** and the **[ACE tokenizer audit](#the-ace-tokenizer-audit)**.
 
 <br>
 
@@ -80,7 +80,9 @@ The runtime that enforces those standards for regulated industries, with a signe
 
 <br>
 
-## Research: The Reading Bill
+## Research
+
+### The Reading Bill
 
 **What it costs an AI agent to read the African web, and who shapes the price.** On the median page an agent reads in Africa, as served HTML, 98% of the tokens it pays for are markup, not visible text. The study measured 100,351 pages on 48,735 local websites in 18 African countries, opened 4,431 pages in a real browser from Johannesburg, built the same page four ways in WordPress, and collected 11,143 answers from five AI models.
 
@@ -92,6 +94,10 @@ The runtime that enforces those standards for regulated industries, with a signe
 | Cloudflare's token rule misjudges African text | characters divided by four undercounts African text by 21% and overcounts English by 18% |
 
 <a href="https://tbrunoh.github.io/reading-bill/"><b>Read the research →</b></a> &nbsp; <a href="https://tbrunoh.github.io/reading-bill/The-Reading-Bill.pdf"><b>PDF →</b></a> &nbsp; <a href="https://github.com/tbrunoh/reading-bill"><b>Data and code →</b></a> &nbsp; <a href="https://osf.io/rw76s"><b>Registration →</b></a> &nbsp; <a href="https://doi.org/10.5281/zenodo.24643514"><b>DOI →</b></a>
+
+### The ACE tokenizer audit
+
+The **[ACE tokenizer audit](https://tbrunoh.github.io/tokenizer-audit/)** measures what 59 African language varieties cost against English on nine released tokenizers: eight cost at most 1.5 times English on a released tokenizer today, and Somali and Oromo miss that mark on all nine. Cite it as [doi:10.5281/zenodo.24565738](https://doi.org/10.5281/zenodo.24565738).
 
 <br><br>
 
