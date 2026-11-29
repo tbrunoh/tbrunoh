@@ -25,7 +25,7 @@
 
 By day I am a Product and Ecosystem Leader in AI Ecosystems at Google, where I shape strategy for how AI agents reach the web: what they can access, how they identify themselves, and what publishers and creators get in return. Outside of it, my personal projects are **[ACE](#ace-the-african-context-engine)**, checked, local, citable knowledge for Africa on any phone (USSD, SMS/RCS, voice, WhatsApp and MCP); **[Korext](https://korext.com)**, a governance runtime for AI generated code with **[seven open standards](https://oss.korext.com)** that make AI written software traceable, licensable and accountable; and **[Inclusive Skin AI](#inclusive-skin-ai)**, skin analysis built for melanin-rich skin first.
 
-I write about AI that reaches people on the phones they already own, and about getting public data to the people it is meant to serve: **[Writing](https://tbrunoh.github.io/writing/)**.
+I write about AI that reaches people on the phones they already own, about what AI agents pay to read the web, and about getting public data to the people it is meant to serve: **[Writing](https://tbrunoh.github.io/writing/)**. My latest research is **[The Reading Bill](#research-the-reading-bill)**.
 
 <br>
 
@@ -79,6 +79,21 @@ The runtime that enforces those standards for regulated industries, with a signe
 </table>
 
 <br>
+
+## Research: The Reading Bill
+
+**What it costs an AI agent to read the African web, and who shapes the price.** On the median page an agent reads in Africa, as served HTML, 98% of the tokens it pays for are markup, not visible text. The study measured 100,351 pages on 48,735 local websites in 18 African countries, opened 4,431 pages in a real browser from Johannesburg, built the same page four ways in WordPress, and collected 11,143 answers from five AI models.
+
+| Finding | Result |
+|---|---|
+| Language raises the bill far less than the words | visible text 1.40x on local language pages, agent bill 1.17x on the accessibility tree |
+| Platform explains more of the markup than country | about 6 times as much variance; the median Wix page is 351,807 tokens |
+| The accessibility tree answers as well as raw HTML | about one fifteenth of the tokens per correct answer, no loss of accuracy |
+| Cloudflare's token rule misjudges African text | characters divided by four undercounts African text by 21% and overcounts English by 18% |
+
+<a href="https://tbrunoh.github.io/reading-bill/"><b>Read the research →</b></a> &nbsp; <a href="https://tbrunoh.github.io/reading-bill/The-Reading-Bill.pdf"><b>PDF →</b></a> &nbsp; <a href="https://github.com/tbrunoh/reading-bill"><b>Data and code →</b></a> &nbsp; <a href="https://osf.io/rw76s"><b>Registration →</b></a>
+
+<br><br>
 
 ## ACE: the African Context Engine
 
