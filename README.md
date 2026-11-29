@@ -25,7 +25,7 @@
 
 By day I am a Product and Ecosystem Leader in AI Ecosystems at Google, where I shape strategy for how AI agents reach the web: what they can access, how they identify themselves, and what publishers and creators get in return. Outside of it, my personal projects are **[ACE](#ace-the-african-context-engine)**, checked, local, citable knowledge for Africa on any phone (USSD, SMS/RCS, voice, WhatsApp and MCP); **[Korext](https://korext.com)**, a governance runtime for AI generated code with **[seven open standards](https://oss.korext.com)** that make AI written software traceable, licensable and accountable; and **[Inclusive Skin AI](#inclusive-skin-ai)**, skin analysis built for melanin-rich skin first.
 
-I write about AI that reaches people on the phones they already own, about what AI agents pay to read the web, and about getting public data to the people it is meant to serve: **[Writing](https://tbrunoh.github.io/writing/)**. My latest research is **[The Reading Bill](#the-reading-bill)** and the **[ACE tokenizer audit](#the-ace-tokenizer-audit)**.
+I write about AI that reaches people on the phones they already own, about what AI agents pay to read the web, and about getting public data to the people it is meant to serve: **[Writing](https://tbrunoh.github.io/writing/)**. My latest research is **[24/7 Agents and the African Web](#247-agents-and-the-african-web)**, **[The Reading Bill](#the-reading-bill)** and the **[ACE tokenizer audit](#the-ace-tokenizer-audit)**.
 
 <br>
 
@@ -81,6 +81,20 @@ The runtime that enforces those standards for regulated industries, with a signe
 <br>
 
 ## Research
+
+### 24/7 Agents and the African Web
+
+**Africa's web is open to AI agents; the gap is in the chat and the wallet.** A preregistered study of the top 5,000 websites in 21 countries: five African markets (Nigeria, Kenya, South Africa, Ghana and Egypt), India, Brazil and the United States, and 13 further African countries. Each site was placed on a ladder of agent readiness, labelled for the Critical User Journeys agents are built for, and matched to the payment rails behind its checkout.
+
+| Finding | Five African markets | United States |
+|---|---|---|
+| Sites walled to AI agents | 6.2% to 8.6% | 22.3% |
+| Sites an agent can act on | 1.4% to 3.0% | 2.1% |
+| Commercial sites that send buyers to WhatsApp or Telegram with no web checkout | 5.0% to 8.7% | 0.11% |
+| Sites serving a Critical User Journey with a payment rail other than chat that accept cards | Kenya 77%, Ghana 75% | 100% |
+| AI training walls inside Cloudflare's managed block | 37% to 50% | 13% |
+
+<a href="https://tbrunoh.github.io/agentic-fork/"><b>Read the research →</b></a> &nbsp; <a href="https://tbrunoh.github.io/agentic-fork/24-7-Agents-African-Web.pdf"><b>PDF →</b></a> &nbsp; <a href="https://github.com/tbrunoh/agentic-fork"><b>Data and code →</b></a> &nbsp; <a href="https://osf.io/p6xet"><b>Preregistration →</b></a> &nbsp; <a href="https://doi.org/10.5281/zenodo.24659288"><b>DOI →</b></a>
 
 ### The Reading Bill
 
