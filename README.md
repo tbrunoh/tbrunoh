@@ -91,7 +91,7 @@ The runtime that enforces those standards for regulated industries, with a signe
 | The accessibility tree answers as well as raw HTML | about one fifteenth of the tokens per correct answer, no loss of accuracy |
 | Cloudflare's token rule misjudges African text | characters divided by four undercounts African text by 21% and overcounts English by 18% |
 
-<a href="https://tbrunoh.github.io/reading-bill/"><b>Read the research →</b></a> &nbsp; <a href="https://tbrunoh.github.io/reading-bill/The-Reading-Bill.pdf"><b>PDF →</b></a> &nbsp; <a href="https://github.com/tbrunoh/reading-bill"><b>Data and code →</b></a> &nbsp; <a href="https://osf.io/rw76s"><b>Registration →</b></a>
+<a href="https://tbrunoh.github.io/reading-bill/"><b>Read the research →</b></a> &nbsp; <a href="https://tbrunoh.github.io/reading-bill/The-Reading-Bill.pdf"><b>PDF →</b></a> &nbsp; <a href="https://github.com/tbrunoh/reading-bill"><b>Data and code →</b></a> &nbsp; <a href="https://osf.io/rw76s"><b>Registration →</b></a> &nbsp; <a href="https://doi.org/10.5281/zenodo.24643514"><b>DOI →</b></a>
 
 <br><br>
 
