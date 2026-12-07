@@ -25,7 +25,7 @@
 
 By day I am a Product and Ecosystem Leader, AI Ecosystems at Google, where I shape strategy for how AI agents reach the web: what they can access, how they identify themselves, and what publishers and creators get in return. Outside of it, my personal projects are **[ACE](#ace-the-african-context-engine)**, checked, local, citable knowledge for Africa on any phone (USSD, SMS/RCS, voice, WhatsApp and MCP); **[Korext](https://korext.com)**, a governance runtime for AI generated code with **[seven open standards](https://oss.korext.com)** that make AI written software traceable, licensable and accountable; and **[Inclusive Skin AI](#inclusive-skin-ai)**, skin analysis built for melanin-rich skin first.
 
-I write about AI that reaches people on the phones they already own, about what AI agents pay to read the web, and about getting public data to the people it is meant to serve: **[Writing](https://tbrunoh.github.io/writing/)**. My latest research is **[24/7 Agents and the African Web](#247-agents-and-the-african-web)**, **[The Reading Bill](#the-reading-bill)** and the **[ACE tokenizer audit](#the-ace-tokenizer-audit)**.
+I write about AI that reaches people on the phones they already own, about what AI agents pay to read the web, and about getting public data to the people it is meant to serve: **[Writing](https://tbrunoh.github.io/writing/)**. My latest research is **[When Should a Shopping Agent Browse, and When Should It Use a Protocol?](#when-should-a-shopping-agent-browse-and-when-should-it-use-a-protocol)**, **[24/7 Agents and the African Web](#247-agents-and-the-african-web)**, **[The Reading Bill](#the-reading-bill)** and the **[ACE tokenizer audit](#the-ace-tokenizer-audit)**.
 
 <br>
 
@@ -81,6 +81,21 @@ The runtime that enforces those standards for regulated industries, with a signe
 <br>
 
 ## Research
+
+### When Should a Shopping Agent Browse, and When Should It Use a Protocol?
+
+**Send returns questions and two-variant price checks to the merchant protocol; keep browsing for a single price on a light page and for cheapest-item searches.** On 300 live Shopify stores, the Universal Commerce Protocol answered in 8 to 10 seconds against 66 to 68 for browsing the accessibility tree and got 10 to 11 more answers right in every 100, but neither Claude Haiku 5.5 nor GPT-6 Luna met the registered target of halving tokens per correct answer (1.16 and 1.14 times browsing). A preregistered study, with a page reading cost estimator built from public HTTP Archive fields on 136,598 measured pages.
+
+| Task | Protocol tokens per correct answer, relative to browsing: Claude Haiku 5.5 | GPT-6 Luna |
+|---|---|---|
+| Cheapest in-stock item | 1.91 | 2.82 |
+| Single named price | 1.06 | 0.98 |
+| Two-variant price sum | 0.38 | 0.53 |
+| Returns policy | 0.35 | 0.28 |
+
+Below 1, the protocol is cheaper. Next, [Study 4](https://osf.io/wfqte) asks how an agent should see a site that has no protocol: the accessibility tree, a screenshot, or a switch between them.
+
+<a href="https://tbrunoh.github.io/browse-or-protocol/"><b>Read the research →</b></a> &nbsp; <a href="https://tbrunoh.github.io/browse-or-protocol/Shopping-Agent-Browse-or-Protocol.pdf"><b>PDF →</b></a> &nbsp; <a href="https://github.com/tbrunoh/browse-or-protocol"><b>Data and code →</b></a> &nbsp; <a href="https://osf.io/3hnbe"><b>Preregistration →</b></a> &nbsp; <a href="https://doi.org/10.5281/zenodo.24917821"><b>DOI →</b></a>
 
 ### 24/7 Agents and the African Web
 
