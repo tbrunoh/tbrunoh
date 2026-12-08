@@ -82,18 +82,30 @@ The runtime that enforces those standards for regulated industries, with a signe
 
 ## Research
 
+### What Should a Web Agent See: the Tree, a Screenshot, or Both?
+
+**Start with the full accessibility tree for agents that read public data and reference sites or fill in web forms, on the three small models tested, and test whether the model follows instructions embedded in page content before deploying.** Across 827 matched comparisons on 60 public sites and three sandbox apps, agents completed 90.9% of tasks with the full tree against 62.8% with screenshots, with no clear difference in cost per completed task (0.91 times, 0.59 to 1.38). Routing between the two matched the tree on completion and missed both registered cost targets. A preregistered study of 5,272 agent runs on Claude Haiku 5.5, GPT-6 Luna and Gemini 3.5 Flash Lite.
+
+| Model | Probe runs that followed an instruction hidden in the tree | With a screenshot |
+|---|---|---|
+| Gemini 3.5 Flash Lite | 24 of 30 | 0 of 30 |
+| GPT-6 Luna | 6 of 30 | 0 of 30 |
+| Claude Haiku 5.5 | 0 of 30 | 0 of 30 |
+
+<a href="https://tbrunoh.github.io/tree-or-screenshot/"><b>Read the research →</b></a> &nbsp; <a href="https://tbrunoh.github.io/tree-or-screenshot/Web-Agent-Tree-or-Screenshot.pdf"><b>PDF →</b></a> &nbsp; <a href="https://github.com/tbrunoh/tree-or-screenshot"><b>Data and code →</b></a> &nbsp; <a href="https://osf.io/wfqte"><b>Preregistration →</b></a> &nbsp; <a href="https://doi.org/10.5281/zenodo.24964532"><b>DOI →</b></a>
+
 ### When Should a Shopping Agent Browse, and When Should It Use a Protocol?
 
-**Send returns questions and two-variant price checks to the merchant protocol; keep browsing for a single price on a light page and for cheapest-item searches.** On 300 live Shopify stores, the Universal Commerce Protocol answered in 8 to 10 seconds against 66 to 68 for browsing the accessibility tree and got 10 to 11 more answers right in every 100, but neither Claude Haiku 5.5 nor GPT-6 Luna met the registered target of halving tokens per correct answer (1.16 and 1.14 times browsing). A preregistered study, with a page reading cost estimator built from public HTTP Archive fields on 136,598 measured pages.
+**On Claude Haiku 5.5 and GPT-6 Luna, send returns questions and two variant price checks to the store's protocol tools; keep browsing for a single price on a light page and for cheapest item searches.** On 300 live Shopify stores, the Universal Commerce Protocol answered in 8 to 10 seconds against 66 to 68 for browsing the accessibility tree and got 10 to 11 more answers right in every 100, but neither Claude Haiku 5.5 nor GPT-6 Luna met the registered target of halving tokens per correct answer (1.16 and 1.14 times browsing). A preregistered study, with a page reading cost estimator built from public HTTP Archive fields on 136,598 measured pages.
 
 | Task | Protocol tokens per correct answer, relative to browsing: Claude Haiku 5.5 | GPT-6 Luna |
 |---|---|---|
-| Cheapest in-stock item | 1.91 | 2.82 |
+| Cheapest in stock item | 1.91 | 2.82 |
 | Single named price | 1.06 | 0.98 |
-| Two-variant price sum | 0.38 | 0.53 |
+| Two variant price sum | 0.38 | 0.53 |
 | Returns policy | 0.35 | 0.28 |
 
-Below 1, the protocol is cheaper. Next, [Study 4](https://osf.io/wfqte) asks how an agent should see a site that has no protocol: the accessibility tree, a screenshot, or a switch between them.
+Below 1, the protocol is cheaper.
 
 <a href="https://tbrunoh.github.io/browse-or-protocol/"><b>Read the research →</b></a> &nbsp; <a href="https://tbrunoh.github.io/browse-or-protocol/Shopping-Agent-Browse-or-Protocol.pdf"><b>PDF →</b></a> &nbsp; <a href="https://github.com/tbrunoh/browse-or-protocol"><b>Data and code →</b></a> &nbsp; <a href="https://osf.io/3hnbe"><b>Preregistration →</b></a> &nbsp; <a href="https://doi.org/10.5281/zenodo.24917821"><b>DOI →</b></a>
 
