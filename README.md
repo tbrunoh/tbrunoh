@@ -82,6 +82,8 @@ The runtime that enforces those standards for regulated industries, with a signe
 
 ## Research
 
+Every paper below is also listed on [Google Scholar](https://scholar.google.com/citations?user=7IA3YEgAAAAJ).
+
 ### What Should a Web Agent See: the Tree, a Screenshot, or Both?
 
 **Start with the full accessibility tree for agents that read public data and reference sites or fill in web forms, on the three small models tested, and test whether the model follows instructions embedded in page content before deploying.** Across 827 matched comparisons on 60 public sites and three sandbox apps, agents completed 90.9% of tasks with the full tree against 62.8% with screenshots, with no clear difference in cost per completed task (0.91 times, 0.59 to 1.38). Routing between the two matched the tree on completion and missed both registered cost targets. A preregistered study of 5,272 agent runs on Claude Haiku 5.5, GPT-6 Luna and Gemini 3.5 Flash Lite.
@@ -266,6 +268,7 @@ Born and raised in Kenya. More than a decade at Google, including five years sha
 
 <a href="https://tbrunoh.github.io"><img src="https://img.shields.io/badge/Website-006B69?style=for-the-badge" alt="Website"></a>
 <a href="https://linkedin.com/in/tbrunoh"><img src="https://img.shields.io/badge/LinkedIn-364E3C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://scholar.google.com/citations?user=7IA3YEgAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-006B69?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
 <a href="https://korext.com"><img src="https://img.shields.io/badge/Korext_Platform-364E3C?style=for-the-badge" alt="Korext Platform"></a>
 <a href="https://oss.korext.com"><img src="https://img.shields.io/badge/Korext_Open_Source-8F5E24?style=for-the-badge" alt="Korext Open Source"></a>
 <a href="mailto:maintainers@korext.com"><img src="https://img.shields.io/badge/Email-253239?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
