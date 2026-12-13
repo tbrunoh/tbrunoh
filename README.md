@@ -128,14 +128,15 @@ Below 1, the protocol route is cheaper. The returns saving most likely came from
 
 ### The Reading Bill
 
-**On the median African web page, 98% of the HTML an AI agent reads is markup, not text.** To find a price or a phone number, Claude Fable 5.2 used 15 times the tokens reading raw HTML as reading the accessibility tree, with no measurable difference in accuracy. The study measured 100,351 pages on 48,735 local websites in 18 African countries, opened 4,431 pages in a real browser from Johannesburg, built the same page four ways in WordPress, and collected 11,143 answers from five AI models.
+**If I were building an agent to find a price, a phone number or a date, I would start with the browser's accessibility tree.** On the same 149 questions, Claude Fable 5.2 got 125 right from the tree and 122 from served HTML, at 10,203 against 156,725 tokens per correct answer. The study measured 100,351 page and country records on 48,735 local websites in 18 African countries, opened 4,431 pages in a real browser from Johannesburg, built the same page four ways in WordPress, and collected 11,143 answers from five AI models. Version 1.1.0, corrected 13 December 2026.
 
 | Finding | Result |
 |---|---|
-| Language raises the bill far less than the words | visible text 1.40x on local language pages, agent bill 1.17x on the accessibility tree |
-| Platform explains more of the markup than country | about 6 times as much variance; the median Wix page is 351,807 tokens |
-| The accessibility tree answers as well as raw HTML | about one fifteenth of the tokens per correct answer, no loss of accuracy |
-| Cloudflare's token rule misjudges African text | characters divided by four undercounts African text by 21% and overcounts English by 18% |
+| Tree against raw HTML, same model and questions | Claude 125 of 149 from the tree, 122 from served HTML; about 15 times the tokens per correct answer on served HTML |
+| Extracted visible text | 2.2% of served HTML tokens at the median; 1.8% on comparator sites in India, Brazil and the United States |
+| Platform against country | in the fitted model, platform accounts for about 6 times as much of the variation outside visible text; the median Wix page is 351,807 tokens |
+| Local language pages against their English counterparts | at the median, 1.40x the visible text tokens and 1.17x the accessibility tree tokens on 80 same site page pairs |
+| Characters divided by four, applied offline (the rule Cloudflare's header followed on 62 English cloudflare.com pages) | undercounts African text by 21% and overcounts English by 18% |
 
 <a href="https://tbrunoh.github.io/reading-bill/"><b>Read the research →</b></a> &nbsp; <a href="https://tbrunoh.github.io/reading-bill/The-Reading-Bill.pdf"><b>PDF →</b></a> &nbsp; <a href="https://github.com/tbrunoh/reading-bill"><b>Data and code →</b></a> &nbsp; <a href="https://osf.io/rw76s"><b>Registration →</b></a> &nbsp; <a href="https://doi.org/10.5281/zenodo.24643514"><b>DOI →</b></a>
 
