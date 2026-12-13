@@ -98,7 +98,7 @@ Every paper below is also listed on [Google Scholar](https://scholar.google.com/
 
 ### When Should a Shopping Agent Browse, and When Should It Use a Protocol?
 
-**On Claude Haiku 5.5 and GPT-6 Luna, send returns questions and two variant price checks to the store's protocol tools; keep browsing for a single price on a light page and for cheapest item searches.** On 300 live Shopify stores, the Universal Commerce Protocol answered in 8 to 10 seconds against 66 to 68 for browsing the accessibility tree and got 10 to 11 more answers right in every 100, but neither Claude Haiku 5.5 nor GPT-6 Luna met the registered target of halving tokens per correct answer (1.16 and 1.14 times browsing). A preregistered study, with a page reading cost estimator built from public HTTP Archive fields on 136,598 measured pages.
+**Route shopping questions by task. Try Shopify's protocol route for two variant price checks; keep browsing for cheapest item searches, for a single price on a light page, and for returns questions until the replacement policy tool is tested.** On 300 sampled Shopify stores, Shopify's protocol route answered in 8 to 10 seconds against 66 to 68 for browsing the accessibility tree and got 10 to 11 more answers right in every 100, but on Claude Haiku 5.5 it cost about 3.2 cents per correct answer against 0.8 cents for browsing, and neither Claude Haiku 5.5 nor GPT-6 Luna met the registered target of halving tokens per correct answer (1.16 and 1.14 times browsing). A preregistered study, with a page reading cost estimator built from public HTTP Archive fields on 136,598 measured pages. Version 1.0.5, corrected 13 December 2026.
 
 | Task | Protocol tokens per correct answer, relative to browsing: Claude Haiku 5.5 | GPT-6 Luna |
 |---|---|---|
@@ -107,13 +107,13 @@ Every paper below is also listed on [Google Scholar](https://scholar.google.com/
 | Two variant price sum | 0.38 | 0.53 |
 | Returns policy | 0.35 | 0.28 |
 
-Below 1, the protocol is cheaper.
+Below 1, the protocol route is cheaper. The returns saving most likely came from a tool Shopify maintains only until 15 January 2027.
 
 <a href="https://tbrunoh.github.io/browse-or-protocol/"><b>Read the research →</b></a> &nbsp; <a href="https://tbrunoh.github.io/browse-or-protocol/Shopping-Agent-Browse-or-Protocol.pdf"><b>PDF →</b></a> &nbsp; <a href="https://github.com/tbrunoh/browse-or-protocol"><b>Data and code →</b></a> &nbsp; <a href="https://osf.io/3hnbe"><b>Preregistration →</b></a> &nbsp; <a href="https://doi.org/10.5281/zenodo.24917821"><b>DOI →</b></a>
 
 ### 24/7 Agents and the African Web
 
-**Where shopping agents may encounter chat: a website study across five African markets.** In Nigeria, Kenya, South Africa, Ghana and Egypt, 777 of 11,042 commercial or service website records showed a WhatsApp or Telegram signal and no web checkout detected by home page rules. The study did not test whether customers could order in chat or whether an agent could complete either path. A preregistered study of the top 5,000 websites in 21 countries: five African markets (Nigeria, Kenya, South Africa, Ghana and Egypt), India, Brazil and the United States, and 13 further African countries. Each record was placed on a ladder set by detected signals. No agent was run and no purchase was attempted. Version 1.3.0, corrected 13 December 2026.
+**Where shopping agents may encounter chat: a website study across five African markets.** In Nigeria, Kenya, South Africa, Ghana and Egypt, 777 of 11,042 commercial or service website records showed a WhatsApp or Telegram signal and no web checkout detected by home page rules. The study did not test whether customers could order in chat or whether an agent could complete either path. A preregistered study of the top 5,000 websites in 21 countries: five African markets (Nigeria, Kenya, South Africa, Ghana and Egypt), India, Brazil and the United States, and 13 further African countries. Each record was placed on a ladder set by detected signals. No agent was run and no purchase was attempted. Version 1.3.1, corrected 13 December 2026.
 
 | Finding | Five African markets | United States |
 |---|---|---|
