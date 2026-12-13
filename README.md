@@ -113,15 +113,16 @@ Below 1, the protocol is cheaper.
 
 ### 24/7 Agents and the African Web
 
-**In five African markets, one commercial website in 14 ends the sale in a chat app. In the United States, 2 of 1,885 do.** Fewer African sites refuse AI agents than American ones; for agents that shop for people, the sale, with its chat and payment, is where they would stop. A preregistered study of the top 5,000 websites in 21 countries: five African markets (Nigeria, Kenya, South Africa, Ghana and Egypt), India, Brazil and the United States, and 13 further African countries. Each site was placed on a ladder of agent readiness, labelled for the Critical User Journeys agents are built for, and matched to the payment rails behind its checkout.
+**Where shopping agents may encounter chat: a website study across five African markets.** In Nigeria, Kenya, South Africa, Ghana and Egypt, 777 of 11,042 commercial or service website records showed a WhatsApp or Telegram signal and no web checkout detected by home page rules. The study did not test whether customers could order in chat or whether an agent could complete either path. A preregistered study of the top 5,000 websites in 21 countries: five African markets (Nigeria, Kenya, South Africa, Ghana and Egypt), India, Brazil and the United States, and 13 further African countries. Each record was placed on a ladder set by detected signals. No agent was run and no purchase was attempted. Version 1.3.0, corrected 13 December 2026.
 
 | Finding | Five African markets | United States |
 |---|---|---|
-| Sites walled to AI agents | 6.2% to 8.6% | 22.3% |
-| Sites an agent can act on | 1.4% to 3.0% | 2.1% |
-| Commercial sites that send buyers to WhatsApp or Telegram with no web checkout | 5.0% to 8.7% | 0.11% |
-| Sites serving a Critical User Journey with a payment rail other than chat that accept cards | Kenya 77%, Ghana 75% | 100% |
-| AI training walls inside Cloudflare's managed block | 37% to 50% | 13% |
+| Records with a robots.txt rule disallowing at least one tracked AI user-agent identifier (share of laddered records) | 4.3% to 6.4% | 8.8% |
+| Records with a detected bot defence | 1.9% to 2.7% | 13.7% |
+| Records with structured data and a detected transaction signal | 1.4% to 3.0% | 2.1% |
+| Commercial or service records with a chat signal and no detected web checkout | 5.0% to 8.7% (777 of 11,042) | 2 of 1,885 |
+| Eligible records with a card rail detected | Kenya 88 of 114, Ghana 84 of 112 | 247 of 247 |
+| Training crawler refusals entirely inside Cloudflare marked rules | 37% to 50% | 86 of 658 (13.1%) |
 
 <a href="https://tbrunoh.github.io/agentic-fork/"><b>Read the research →</b></a> &nbsp; <a href="https://tbrunoh.github.io/agentic-fork/24-7-Agents-African-Web.pdf"><b>PDF →</b></a> &nbsp; <a href="https://github.com/tbrunoh/agentic-fork"><b>Data and code →</b></a> &nbsp; <a href="https://osf.io/p6xet"><b>Preregistration →</b></a> &nbsp; <a href="https://doi.org/10.5281/zenodo.24659288"><b>DOI →</b></a>
 
