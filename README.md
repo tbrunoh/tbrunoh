@@ -142,7 +142,7 @@ Below 1, the protocol route is cheaper. The returns saving most likely came from
 
 ### The ACE tokenizer audit
 
-**Eight of 59 African language varieties cost at most 1.5 times English on their best released tokenizer.** The **[ACE tokenizer audit](https://tbrunoh.github.io/tokenizer-audit/)** measures nine released tokenizers on FLORES-200 and on ACE's own text: for Amharic, Gemma 4 needs a third of o200k's tokens, Somali and Oromo miss 1.5 on all nine, and on a basic phone ACE's French facts take more than twice the SMS of English. Cite it as [doi:10.5281/zenodo.24565738](https://doi.org/10.5281/zenodo.24565738).
+**Compare tokenizers per language before choosing a model: no released tokenizer gives the lowest ratio for all 59 African language varieties measured.** The **[ACE tokenizer audit](https://tbrunoh.github.io/tokenizer-audit/)** measures nine released tokenizers on FLORES-200 and on ACE's own text: eight varieties used at most 1.5 times the English tokens by point estimate (seven on devtest by the audit's whole interval rule), for Amharic Gemma 4 needs about a third of o200k's tokens, Somali and Oromo miss 1.5 on all nine, and on a basic phone ACE's French facts take more than twice the SMS segments of English. The audit counts tokens and does not measure answer quality. Corrected 14 December 2026. Cite it as [doi:10.5281/zenodo.24565738](https://doi.org/10.5281/zenodo.24565738).
 
 <br><br>
 
